@@ -15,5 +15,4 @@ public class FullStackApplication {
 		SpringApplication.run(FullStackApplication.class, args);
 		logger.info("Application started!"); //implementation of Logback class
 	}
-
 }
