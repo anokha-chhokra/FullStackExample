@@ -8,10 +8,12 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class FullStackApplication {
 
+	//include Logback class to create and view logs
 	public static final Logger logger = LoggerFactory.getLogger(FullStackApplication.class);
+
 	public static void main(String[] args) {
 		SpringApplication.run(FullStackApplication.class, args);
-		logger.info("Application started!");
+		logger.info("Application started!"); //implementation of Logback class
 	}
 
 }
