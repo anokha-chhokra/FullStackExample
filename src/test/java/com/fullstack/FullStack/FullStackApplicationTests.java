@@ -1,4 +1,4 @@
-package com.fullstack.Full_Stack;
+package com.fullstack.FullStack;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -1,4 +1,4 @@
-package com.fullstack.Full_Stack;
+package com.fullstack.FullStack;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
