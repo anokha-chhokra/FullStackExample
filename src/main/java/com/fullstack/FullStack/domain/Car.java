@@ -15,6 +15,9 @@ public class Car {
 
     private int price, modelYear;
 
+    //required for hibernate (Idk why, but it does :/)
+    public Car() {}
+
     public Car(String brand, String model, String color, String registration, int price, int modelYear) {
         super();
         this.brand = brand;
