@@ -1,5 +1,8 @@
 package com.fullstack.FullStack;
-import com.fullstack.FullStack.domain.*;
+import com.fullstack.FullStack.domain.Car;
+import com.fullstack.FullStack.domain.CarRepository;
+import com.fullstack.FullStack.domain.OwnerRepository;
+import com.fullstack.FullStack.domain.Owner;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -23,12 +26,10 @@ public class FullStackApplication implements CommandLineRunner {
 
 	private final CarRepository carRepository;
 	private final OwnerRepository ownerRepository;
-	private final AppUserRepository appUserRepository;
 
-	public FullStackApplication(CarRepository carRepository, OwnerRepository ownerRepository, AppUserRepository appUserRepository) {
+	public FullStackApplication(CarRepository carRepository, OwnerRepository ownerRepository) {
 		this.carRepository = carRepository;
 		this.ownerRepository = ownerRepository;
-		this.appUserRepository = appUserRepository;
 	}
 
 	@Override
@@ -44,10 +45,5 @@ public class FullStackApplication implements CommandLineRunner {
 		for (Car car : carRepository.findAll()) {
 			logger.info("brand: {}, model: {}", car.getBrand(), car.getModel());
 		}
-
-		//username=user, password=password
-		appUserRepository.save(new AppUser("user", "$2a$12$ZpZQwBmkJDZ5xCGgrv.P7OYOZ4ANkN./ETa8n/kezxeqk7WmS9Qcu", "USER"));
-		//username=admin, password=admin
-		appUserRepository.save(new AppUser("admin", "$2a$12$xBHULjaR.6535SBb5zdiB.Y8hoo//Gi9CwzOTXoO55wluJnTT/DGm", "ADMIN"));
 	}
 }
